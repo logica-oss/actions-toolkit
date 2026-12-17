@@ -22,7 +22,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Sync Agent Config
-        uses: logica-oss/synac@3f44c1c225ed3380e9989f8e07f98a2122138496 # v0.2.2
+        uses: logica-oss/synac@6e08738e9a91c2b1b1a4b2c97c49ada5e066e7e1 # v0.2.3
         with:
           verify: "false"
       - name: Autofix Text
